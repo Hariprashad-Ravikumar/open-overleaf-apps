@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <CommunityApplications>
-  <Profile>Hi, I'm Hari Ravikumar. I have a PhD in physics and wrote my papers in LaTeX. I make Open-OverLeaf, a LaTeX editor that you host yourself, with a lot of help from Claude.</Profile>
+  <Profile>Hi, I'm Hariprashad Ravikumar. I have a PhD in physics and wrote my papers in LaTeX. I make Open-OverLeaf, a LaTeX editor that you host yourself, with a lot of help from Claude.</Profile>
   <Icon>https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/packaging/icon.png</Icon>
   <WebPage>https://hariprashad-ravikumar.github.io</WebPage>
 </CommunityApplications>
