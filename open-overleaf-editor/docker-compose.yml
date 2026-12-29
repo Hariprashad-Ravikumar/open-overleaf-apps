@@ -7,7 +7,7 @@ services:
       PROXY_AUTH_WHITELIST: '/git/*'
 
   server:
-    image: ghcr.io/hariprashad-ravikumar/open-overleaf:0.2.0@sha256:def04a5e16537d0b93cefd33e6c846f032d3db2fb48e76857bca8bd85678b2f8
+    image: ghcr.io/hariprashad-ravikumar/open-overleaf:0.2.1@sha256:f0ae09c51e8f398d720517a98bbd0cf7b7dcd0563317972baf60a5174f597a77
     user: '1000:1000'
     restart: on-failure
     volumes:

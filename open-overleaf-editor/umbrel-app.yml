@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Open-OverLeaf
-version: '0.2.0'
+version: '0.2.1'
 tagline: Write LaTeX papers with your co-authors
 description: >-
   Write LaTeX papers in the browser with the people you publish with. Several people can type in the same file, a reviewer can suggest changes that you accept or reject, and each project can sync with a GitHub repository. TeX Live is included, so the download is about 3 GB.
@@ -14,7 +14,8 @@ description: >-
 
 
   Open-OverLeaf is an independent open-source project. It is not affiliated with or endorsed by Overleaf and shares no code with it. It was built with a lot of help from Claude, an AI model. It is new, so keep a copy of anything important.
-releaseNotes: ''
+releaseNotes: >-
+  Papers whose main document sits in a subfolder now find the files beside it, such as chapters, figures and the bibliography.
 
 developer: Hariprashad Ravikumar
 website: https://hariprashad-ravikumar.github.io/projects/open-overleaf/
