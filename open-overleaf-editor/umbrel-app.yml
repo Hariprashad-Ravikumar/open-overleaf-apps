@@ -1,0 +1,37 @@
+manifestVersion: 1
+id: open-overleaf-editor
+storage:
+  dataRoot: data
+category: files
+name: Open-OverLeaf
+version: '0.2.0'
+tagline: Write LaTeX papers with your co-authors
+description: >-
+  Write LaTeX papers in the browser with the people you publish with. Several people can type in the same file, a reviewer can suggest changes that you accept or reject, and each project can sync with a GitHub repository. TeX Live is included, so the download is about 3 GB.
+
+
+  The first account you create becomes the admin. You add co-authors yourself, or turn sign-ups on in the settings. Co-authors who don't have your Umbrel password can only open the page after you turn off "Require Umbrel login" in this app's settings on your Umbrel.
+
+
+  Open-OverLeaf is an independent open-source project. It is not affiliated with or endorsed by Overleaf and shares no code with it. It was built with a lot of help from Claude, an AI model. It is new, so keep a copy of anything important.
+releaseNotes: ''
+
+developer: Hariprashad Ravikumar
+website: https://hariprashad-ravikumar.github.io/projects/open-overleaf/
+dependencies: []
+repo: https://github.com/Hariprashad-Ravikumar/Open-OverLeaf
+support: https://github.com/Hariprashad-Ravikumar/Open-OverLeaf/issues
+
+port: 3210
+icon: https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/packaging/icon.png
+gallery:
+  - https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/docs/screenshots/review.png
+  - https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/docs/screenshots/visual.png
+  - https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/docs/screenshots/references.png
+path: ''
+
+defaultUsername: ''
+defaultPassword: ''
+
+submitter: Hariprashad Ravikumar
+submission: https://github.com/Hariprashad-Ravikumar/Open-OverLeaf

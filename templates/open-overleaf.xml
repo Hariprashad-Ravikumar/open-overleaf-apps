@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>open-overleaf</Name>
+  <Repository>ghcr.io/hariprashad-ravikumar/open-overleaf:latest</Repository>
+  <Registry>https://github.com/Hariprashad-Ravikumar/Open-OverLeaf/pkgs/container/open-overleaf</Registry>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Hariprashad-Ravikumar/Open-OverLeaf/issues</Support>
+  <Project>https://github.com/Hariprashad-Ravikumar/Open-OverLeaf</Project>
+  <ReadMe>https://github.com/Hariprashad-Ravikumar/Open-OverLeaf#readme</ReadMe>
+  <Overview>Write LaTeX papers with your co-authors in the browser. Several people can type in the same file, a reviewer can suggest changes that you accept or reject, and each project can sync with a GitHub repository or be cloned with git. TeX Live is included, so the download is about 3 GB.
+
+Open the web page right after you install it, because the first account you create becomes the admin. New sign-ups are off after that. You add co-authors yourself, or turn sign-ups on in the settings.
+
+Open-OverLeaf is an independent open-source project (MIT). It is not affiliated with or endorsed by Overleaf and shares no code with it. It was built with a lot of help from Claude, an AI model. It is new, so keep a copy of anything important.</Overview>
+  <Category>Productivity:</Category>
+  <WebUI>http://[IP]:[PORT:3210]</WebUI>
+  <Icon>https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/packaging/icon.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/docs/screenshots/review.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Hariprashad-Ravikumar/Open-OverLeaf/main/docs/screenshots/visual.png</Screenshot>
+  <ExtraSearchTerms>latex tex editor paper thesis overleaf collaboration</ExtraSearchTerms>
+  <ExtraParams>--user 99:100</ExtraParams>
+  <Config Name="Web page" Target="3210" Default="3210" Mode="tcp" Description="Port for the web page." Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/open-overleaf" Mode="rw" Description="Projects, history, accounts and keys. Back this folder up." Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Compile limit" Target="OPEN_OVERLEAF_COMPILE_TIMEOUT" Default="240" Mode="" Description="Seconds before a compile is stopped." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Behind HTTPS" Target="OPEN_OVERLEAF_SECURE_COOKIES" Default="false" Mode="" Description="Set to true only when you open Open-OverLeaf through a reverse proxy with HTTPS." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+</Container>

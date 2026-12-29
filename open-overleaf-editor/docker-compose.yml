@@ -1,0 +1,14 @@
+services:
+  app_proxy:
+    environment:
+      APP_HOST: open-overleaf-editor_server_1
+      APP_PORT: 3210
+      # git can't show Umbrel's login page. These paths ask for an access token made in Open-OverLeaf.
+      PROXY_AUTH_WHITELIST: '/git/*'
+
+  server:
+    image: ghcr.io/hariprashad-ravikumar/open-overleaf:0.2.0@sha256:def04a5e16537d0b93cefd33e6c846f032d3db2fb48e76857bca8bd85678b2f8
+    user: '1000:1000'
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data/workspace:/data
